@@ -22,7 +22,7 @@ on:
 
 jobs:
   isort-check:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64, podman]
 
     steps:
       - name: Checkout code
